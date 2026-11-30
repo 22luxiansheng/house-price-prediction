@@ -1,0 +1,7 @@
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+plotly==7.2.0
+streamlit==1.65.0
+torch==2.14.1

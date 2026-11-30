@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated model / database / large outputs
+outputs/model.pt
+outputs/preprocessor.pkl
+outputs/template.pkl
+outputs/*.db
+outputs/*.db-*
+outputs/submission.csv
+outputs/dashboard.html
+
+# OS
+.DS_Store
+Thumbs.db
